@@ -18,12 +18,14 @@
 <section id="builder" class="hidden">
 <div class="section-head"><div><h2>Prompt Builder</h2><p>خروجی انگلیسی برای WAI-Illustrious-SDXL-v17 و ComfyUI</p></div></div>
 <div class="panel grid">
-<label>شخصیت<select id="bchar"></select></label>
+<label class="full">شخصیت‌ها (برای انتخاب چند مورد، Ctrl را نگه دار)<select id="bchar" multiple size="6"></select></label>
 <label>سبک<select id="style"><option value="masterpiece, best quality, very aesthetic">Masterpiece / Best quality</option><option value="anime illustration, detailed anime coloring">Anime illustration</option><option value="clean lineart, cel shading">Cel shading</option><option value="semi-realistic anime illustration">Semi-realistic anime</option></select></label>
-<label>لباس<input id="outfit" placeholder="لباس دلخواه؛ خالی = لباس شاخص"></label>
+<label>لباس سفارشی<input id="outfit" placeholder="خالی = لباس شاخص هر شخصیت"></label>
+<label>نسخه لباس<select id="outfitmode"><option value="default">لباس شاخص هر شخصیت</option><option value="casual">لباس روزمره (توصیفی)</option><option value="battle">لباس مبارزه (توصیفی)</option><option value="formal">لباس رسمی (توصیفی)</option></select></label>
 <label>ژست<input id="pose" placeholder="standing, looking at viewer"></label>
 <label>زاویه دوربین<input id="camera" placeholder="three-quarter view, eye-level"></label>
 <label>پس‌زمینه<input id="background" placeholder="sunny garden, detailed background"></label>
+<label>تعداد شخصیت‌ها در کادر<select id="composition"><option value="together">همه کنار هم در یک صحنه</option><option value="separate">هر شخصیت با فضای مشخص</option><option value="portrait">پرتره گروهی</option></select></label>
 <label>نسبت تصویر<select id="ratio"><option>2:3</option><option>9:16</option><option>3:2</option><option>1:1</option><option>16:9</option></select></label>
 <div class="full"><button id="generate" class="btn">ساخت پرامپت</button></div>
 <label class="full">Positive Prompt<textarea id="positive" rows="6"></textarea><button id="copypos" class="btn secondary">کپی Positive</button></label>
@@ -44,6 +46,6 @@
 <div class="full actions"><button id="export" class="btn secondary">خروجی JSON</button><label class="filebtn">ورود JSON<input id="importfile" type="file" accept=".json,application/json"></label><button id="reset" class="btn danger">بازگردانی بانک اولیه</button></div>
 </div>
 </section>
-</main><footer>Character Prompt Studio · داده‌ها در همین مرورگر ذخیره می‌شوند.</footer>
+</main><footer>Character Prompt Studio v2 · انتخاب چند شخصیت · داده‌ها در همین مرورگر ذخیره می‌شوند.</footer>
 <script src="./data.js"></script><script src="./app.js"></script>
 </body></html>
