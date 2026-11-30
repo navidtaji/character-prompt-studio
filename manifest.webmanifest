@@ -1,0 +1,12 @@
+{
+  "name": "Character Prompt Studio",
+  "short_name": "Character Studio",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#10111b",
+  "theme_color": "#171827",
+  "description": "Character database and prompt builder for WAI Illustrious SDXL",
+  "scope": "./"
+}
