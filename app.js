@@ -1,6 +1,17 @@
-const KEY="character-prompt-studio-v1";
+const KEY="character-prompt-studio-v2";
 let db=load();
-function load(){try{const x=JSON.parse(localStorage.getItem(KEY));if(Array.isArray(x))return x}catch(e){}return structuredClone(window.INITIAL_CHARACTERS)}
+function cloneData(value){return JSON.parse(JSON.stringify(value||[]))}
+function load(){
+  // Migrate a non-empty user database, but never let an old empty cache hide bundled characters.
+  for(const key of [KEY,"character-prompt-studio-v1"]){
+    try{
+      const saved=JSON.parse(localStorage.getItem(key));
+      if(Array.isArray(saved)&&saved.length>0)return saved;
+    }catch(e){}
+  }
+  const initial=Array.isArray(window.INITIAL_CHARACTERS)?window.INITIAL_CHARACTERS:[];
+  return cloneData(initial);
+}
 function persist(){localStorage.setItem(KEY,JSON.stringify(db));render()}
 const $=id=>document.getElementById(id);
 function esc(s=""){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
@@ -38,6 +49,7 @@ function clearForm(){["editid","mname","malias","mfranchise","mappearance","mout
 $("clearform").onclick=clearForm;
 $("export").onclick=()=>{const blob=new Blob([JSON.stringify(db,null,2)],{type:"application/json"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="character-database.json";a.click();URL.revokeObjectURL(a.href)};
 $("importfile").onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const x=JSON.parse(await f.text());if(!Array.isArray(x)||!x.every(c=>c.name&&c.franchise))throw Error();db=x;persist();alert("بانک وارد شد.")}catch(err){alert("فایل JSON معتبر نیست.")}e.target.value=""};
-$("reset").onclick=()=>{if(confirm("بانک فعلی جایگزین بانک اولیه شود؟")){db=structuredClone(window.INITIAL_CHARACTERS);persist()}};
+$("reset").onclick=()=>{if(confirm("بانک فعلی جایگزین بانک اولیه شود؟")){db=cloneData(window.INITIAL_CHARACTERS);persist()}};
+if(!Array.isArray(db))db=[];
 render();buildPrompt();
 if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
