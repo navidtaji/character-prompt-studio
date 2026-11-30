@@ -11,14 +11,14 @@
 <nav class="tabs"><button class="tab active" data-tab="library">بانک شخصیت‌ها</button><button class="tab" data-tab="builder">ساخت پرامپت</button><button class="tab" data-tab="manage">مدیریت بانک</button></nav>
 <main>
 <section id="library">
-<div class="section-head"><div><h2>کتابخانه شخصیت‌ها</h2><p>جست‌وجو کن و یک شخصیت را برای ساخت پرامپت انتخاب کن.</p></div></div>
+<div class="section-head"><div><h2>کتابخانه شخصیت‌ها</h2><p>جست‌وجو کن و برای ساخت پرامپت، یک یا چند شخصیت را انتخاب کن.</p></div></div>
 <div class="toolbar"><input id="search" placeholder="جست‌وجوی نام، مجموعه یا ویژگی..."><select id="category"><option value="">همه دسته‌ها</option><option>Anime</option><option>Cartoon</option><option>Disney</option><option>Games</option><option>Animation</option></select><select id="sort"><option value="name">مرتب‌سازی نام</option><option value="franchise">مرتب‌سازی مجموعه</option></select></div>
 <div id="cards" class="cards"></div>
 </section>
 <section id="builder" class="hidden">
 <div class="section-head"><div><h2>Prompt Builder</h2><p>خروجی انگلیسی برای WAI-Illustrious-SDXL-v17 و ComfyUI</p></div></div>
 <div class="panel grid">
-<label class="full">شخصیت‌ها (برای انتخاب چند مورد، Ctrl را نگه دار)<select id="bchar" multiple size="6"></select></label>
+<div class="full"><label>انتخاب شخصیت‌ها</label><div class="select-tools"><input id="charSearch" placeholder="جست‌وجوی شخصیت برای انتخاب..."><button id="selectAll" type="button" class="btn secondary small">انتخاب همه نتایج</button><button id="clearSelection" type="button" class="btn secondary small">پاک‌کردن انتخاب</button></div><div id="selectedCount" class="hint">۰ شخصیت انتخاب شده</div><div id="characterPicker" class="character-picker" aria-label="فهرست انتخاب شخصیت‌ها"></div></div>
 <label>سبک<select id="style"><option value="masterpiece, best quality, very aesthetic">Masterpiece / Best quality</option><option value="anime illustration, detailed anime coloring">Anime illustration</option><option value="clean lineart, cel shading">Cel shading</option><option value="semi-realistic anime illustration">Semi-realistic anime</option></select></label>
 <label>لباس سفارشی<input id="outfit" placeholder="خالی = لباس شاخص هر شخصیت"></label>
 <label>نسخه لباس<select id="outfitmode"><option value="default">لباس شاخص هر شخصیت</option><option value="casual">لباس روزمره (توصیفی)</option><option value="battle">لباس مبارزه (توصیفی)</option><option value="formal">لباس رسمی (توصیفی)</option></select></label>
@@ -39,13 +39,16 @@
 <label>نام انگلیسی *<input id="mname"></label><label>نام‌های دیگر<input id="malias"></label>
 <label>مجموعه / فرنچایز<input id="mfranchise"></label><label>دسته<select id="mcategory"><option>Anime</option><option>Cartoon</option><option>Disney</option><option>Games</option><option>Animation</option></select></label>
 <label class="full">ظاهر و ویژگی‌ها<textarea id="mappearance" rows="2"></textarea></label>
-<label class="full">لباس شاخص<textarea id="moutfit" rows="2"></textarea></label>
+<label class="full">لباس شاخص / پیش‌فرض<textarea id="moutfit" rows="2"></textarea></label>
+<label class="full">لباس روزمره اختصاصی (اختیاری)<textarea id="mcasual" rows="2" placeholder="خالی باشد، توصیف عمومی لباس روزمره استفاده می‌شود"></textarea></label>
+<label class="full">لباس مبارزه اختصاصی (اختیاری)<textarea id="mbattle" rows="2" placeholder="خالی باشد، توصیف عمومی لباس مبارزه استفاده می‌شود"></textarea></label>
+<label class="full">لباس رسمی اختصاصی (اختیاری)<textarea id="mformal" rows="2" placeholder="خالی باشد، توصیف عمومی لباس رسمی استفاده می‌شود"></textarea></label>
 <label class="full">تگ‌های انگلیسی (با کاما جدا کن)<textarea id="mtags" rows="2"></textarea></label>
 <label class="full">یادداشت<textarea id="mnotes" rows="2"></textarea></label>
 <div class="full actions"><button id="savechar" class="btn">ذخیره شخصیت</button><button id="clearform" class="btn secondary">پاک‌کردن فرم</button></div>
 <div class="full actions"><button id="export" class="btn secondary">خروجی JSON</button><label class="filebtn">ورود JSON<input id="importfile" type="file" accept=".json,application/json"></label><button id="reset" class="btn danger">بازگردانی بانک اولیه</button></div>
 </div>
 </section>
-</main><footer>Character Prompt Studio v2 · انتخاب چند شخصیت · داده‌ها در همین مرورگر ذخیره می‌شوند.</footer>
-<script src="./data.js"></script><script src="./app.js"></script>
+</main><footer>Character Prompt Studio v2.1 · انتخاب چندگانه · لباس‌های متنوع · داده‌ها در همین مرورگر ذخیره می‌شوند.</footer>
+<script src="./data.js?v=2.1"></script><script src="./app.js?v=2.1"></script>
 </body></html>

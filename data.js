@@ -8,7 +8,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "pink hair, green eyes",
     "outfit": "red sleeveless top, black gloves, forehead protector",
     "tags": "sakura haruno, naruto, pink hair, green eyes",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 2,
@@ -19,7 +22,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "dark blue hair, pale lavender eyes",
     "outfit": "lavender jacket, dark pants, ninja sandals",
     "tags": "hinata hyuga, naruto, dark blue hair, lavender eyes",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 3,
@@ -30,7 +36,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "blonde hair, brown eyes",
     "outfit": "grey haori, green kimono-style top, forehead diamond mark",
     "tags": "tsunade, naruto, blonde hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 4,
@@ -41,7 +50,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "blonde hair, teal eyes",
     "outfit": "beige outfit, black fishnet armor, giant fan",
     "tags": "temari, naruto, blonde hair, giant fan",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 5,
@@ -52,7 +64,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long blonde hair, blue eyes",
     "outfit": "purple sleeveless outfit, arm guards",
     "tags": "ino yamanaka, naruto, blonde hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 6,
@@ -63,7 +78,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "orange hair, brown eyes",
     "outfit": "blue and white top, jeans, log pose",
     "tags": "nami, one piece, orange hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 7,
@@ -74,7 +92,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "black hair, blue eyes",
     "outfit": "cowboy hat, fitted purple outfit, sunglasses",
     "tags": "nico robin, one piece, black hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 8,
@@ -85,7 +106,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long black hair, blue eyes",
     "outfit": "red patterned dress, gold earrings",
     "tags": "boa hancock, one piece, long black hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 9,
@@ -96,7 +120,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long aqua hair, blue eyes",
     "outfit": "blue crop top, white skirt, gold accessories",
     "tags": "nefertari vivi, one piece, aqua hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 10,
@@ -107,7 +134,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "blue hair, blue eyes",
     "outfit": "capsule corp casual outfit",
     "tags": "bulma, dragon ball, blue hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 11,
@@ -118,7 +148,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "blonde bob, blue eyes",
     "outfit": "denim vest, striped shirt, jeans, boots",
     "tags": "android 18, dragon ball, blonde hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 12,
@@ -129,7 +162,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "black hair, black eyes",
     "outfit": "traditional qipao-inspired outfit",
     "tags": "chi-chi, dragon ball, black hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 13,
@@ -140,7 +176,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "auburn hair, blue eyes",
     "outfit": "red plugsuit, hair clips",
     "tags": "asuka langley, neon genesis evangelion, red hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 14,
@@ -151,7 +190,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "light blue hair, red eyes",
     "outfit": "white plugsuit",
     "tags": "rei ayanami, neon genesis evangelion, blue hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 15,
@@ -162,7 +204,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "purple hair, brown eyes",
     "outfit": "red jacket, black top, cross necklace",
     "tags": "misato katsuragi, neon genesis evangelion",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 16,
@@ -173,7 +218,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "short black hair, dark eyes",
     "outfit": "Survey Corps uniform, red scarf",
     "tags": "mikasa ackerman, attack on titan, short black hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 17,
@@ -184,7 +232,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "blonde hair, blue eyes",
     "outfit": "Survey Corps uniform",
     "tags": "annie leonhart, attack on titan, blonde hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 18,
@@ -195,7 +246,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "blonde hair, blue eyes",
     "outfit": "Survey Corps uniform",
     "tags": "historia reiss, attack on titan, blonde hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 19,
@@ -206,7 +260,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long black hair, red eyes",
     "outfit": "black assassin dress, gold headband",
     "tags": "yor forger, spy x family, black hair, red eyes",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 20,
@@ -217,7 +274,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "silver hair, blue eyes",
     "outfit": "dark fitted spy outfit",
     "tags": "fiona frost, spy x family, silver hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 21,
@@ -228,7 +288,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "red hair, golden ringed eyes",
     "outfit": "white shirt, black tie, black trousers",
     "tags": "makima, chainsaw man, red hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 22,
@@ -239,7 +302,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "blonde hair, red horns, golden eyes",
     "outfit": "white shirt, black tie",
     "tags": "power, chainsaw man, horns",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 23,
@@ -250,7 +316,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "short black hair, green eye patch",
     "outfit": "white shirt, black tie, black trousers",
     "tags": "himeno, chainsaw man, eyepatch",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 24,
@@ -261,7 +330,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long black hair, pink eyes",
     "outfit": "pink kimono, bamboo muzzle",
     "tags": "nezuko kamado, demon slayer, pink eyes",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 25,
@@ -272,7 +344,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "black hair with purple tips, purple eyes",
     "outfit": "butterfly-pattern haori, Demon Slayer uniform",
     "tags": "shinobu kocho, demon slayer, butterfly",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 26,
@@ -283,7 +358,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "pink and green braided hair, green eyes",
     "outfit": "Demon Slayer uniform, white haori",
     "tags": "mitsuri kanroji, demon slayer",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 27,
@@ -294,7 +372,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "black hair, purple eyes",
     "outfit": "Demon Slayer uniform, butterfly hair clip",
     "tags": "kanao tsuyuri, demon slayer",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 28,
@@ -305,7 +386,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "short black hair, grey eyes",
     "outfit": "black shihakusho, white sash",
     "tags": "rukia kuchiki, bleach, short black hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 29,
@@ -316,7 +400,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long blonde hair, blue eyes",
     "outfit": "shihakusho, pink scarf",
     "tags": "rangiku matsumoto, bleach, blonde hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 30,
@@ -327,7 +414,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "purple hair, golden eyes",
     "outfit": "black sleeveless outfit, orange sash",
     "tags": "yoruichi shihouin, bleach, purple hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 31,
@@ -338,7 +428,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long scarlet hair, brown eyes",
     "outfit": "armor, silver plate details",
     "tags": "erza scarlet, fairy tail, red hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 32,
@@ -349,7 +442,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "blonde hair, brown eyes",
     "outfit": "blue skirt, white top, celestial keys",
     "tags": "lucy heartfilia, fairy tail, blonde hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 33,
@@ -360,7 +456,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "blue hair, blue eyes",
     "outfit": "blue dress, long coat",
     "tags": "juvia lockser, fairy tail, blue hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 34,
@@ -371,7 +470,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "blonde twin buns, blue eyes",
     "outfit": "Sailor Moon white and blue sailor uniform",
     "tags": "usagi tsukino, sailor moon, blonde hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 35,
@@ -382,7 +484,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long black hair, purple eyes",
     "outfit": "red and white sailor uniform",
     "tags": "sailor mars, sailor moon, black hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 36,
@@ -393,7 +498,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "brown ponytail, green eyes",
     "outfit": "green and white sailor uniform",
     "tags": "sailor jupiter, sailor moon",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 37,
@@ -404,7 +512,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long black hair, brown eyes",
     "outfit": "green and white school uniform",
     "tags": "kagome higurashi, inuyasha",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 38,
@@ -415,7 +526,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long black hair, brown eyes",
     "outfit": "demon slayer outfit, boomerang",
     "tags": "sango, inuyasha, demon slayer outfit",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 39,
@@ -426,7 +540,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "blonde hair, blue eyes",
     "outfit": "mechanic coveralls, tool belt",
     "tags": "winry rockbell, fullmetal alchemist",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 40,
@@ -437,7 +554,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "blonde hair, brown eyes",
     "outfit": "military uniform",
     "tags": "riza hawkeye, fullmetal alchemist",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 41,
@@ -448,7 +568,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "blonde hair, blue eyes",
     "outfit": "blue dress, white gloves, mechanical hands",
     "tags": "violet evergarden, blonde hair, blue eyes",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 42,
@@ -459,7 +582,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "blonde hair, pink eyes",
     "outfit": "fashionable gyaru clothes",
     "tags": "marin kitagawa, my dress-up darling",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 43,
@@ -470,7 +596,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "short red hair, blue eyes",
     "outfit": "cafe uniform or Lycoris uniform",
     "tags": "chisato nishikigi, lycoris recoil",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 44,
@@ -481,7 +610,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long silver hair, green eyes",
     "outfit": "white and gold mage robe",
     "tags": "frieren, beyond journey's end, elf",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 45,
@@ -492,7 +624,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long purple hair, purple eyes",
     "outfit": "purple mage dress",
     "tags": "fern, frieren, purple hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 46,
@@ -503,7 +638,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long dark hair, blue eyes",
     "outfit": "blue royal battle outfit, steel fans",
     "tags": "kitana, mortal kombat, blue outfit, steel fans",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 47,
@@ -514,7 +652,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "dark hair, amber eyes",
     "outfit": "purple combat outfit, sais, Tarkatan teeth",
     "tags": "mileena, mortal kombat, purple outfit",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 48,
@@ -525,7 +666,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "dark hair, green eyes",
     "outfit": "green assassin outfit, staff",
     "tags": "jade, mortal kombat, green outfit",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 49,
@@ -536,7 +680,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "blonde hair, blue eyes",
     "outfit": "military crop top, tactical pants",
     "tags": "sonya blade, mortal kombat, military outfit",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 50,
@@ -547,7 +694,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long white hair, purple eyes",
     "outfit": "purple royal outfit",
     "tags": "sindel, mortal kombat, white hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 51,
@@ -558,7 +708,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "red hair, red eyes",
     "outfit": "red ninja outfit, blood magic",
     "tags": "skarlet, mortal kombat, red outfit",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 52,
@@ -569,7 +722,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "dark hair, brown eyes",
     "outfit": "gold and yellow Edenian combat outfit",
     "tags": "tanya, mortal kombat",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 53,
@@ -580,7 +736,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "brown ponytail, brown eyes",
     "outfit": "teal tank top, brown shorts, dual pistols",
     "tags": "lara croft, tomb raider, brown ponytail",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 54,
@@ -591,7 +750,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "white bob hair, grey eyes",
     "outfit": "black gothic combat dress, blindfold",
     "tags": "2b, nier automata, white hair, blindfold",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 55,
@@ -602,7 +764,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long white hair, blue eyes",
     "outfit": "white distressed combat outfit",
     "tags": "a2, nier automata, white hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 56,
@@ -613,7 +778,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long black hair, glasses",
     "outfit": "black form-fitting outfit, gun heels",
     "tags": "bayonetta, glasses, black hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 57,
@@ -624,7 +792,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "dark hair in ox horns, brown eyes",
     "outfit": "blue qipao, white boots, spiked bracelets",
     "tags": "chun-li, street fighter, blue qipao",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 58,
@@ -635,7 +806,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "blonde braided hair, blue eyes",
     "outfit": "green leotard, red beret",
     "tags": "cammy white, street fighter, blonde braid",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 59,
@@ -646,7 +820,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "brown hair, blue eyes",
     "outfit": "blue tank top, tactical pants",
     "tags": "jill valentine, resident evil",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 60,
@@ -657,7 +834,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "auburn hair, blue eyes",
     "outfit": "red jacket, jeans",
     "tags": "claire redfield, resident evil",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 61,
@@ -668,7 +848,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long black hair, red eyes",
     "outfit": "white crop top, black skirt, gloves",
     "tags": "tifa lockhart, final fantasy vii",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 62,
@@ -679,7 +862,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long brown hair, green eyes",
     "outfit": "pink dress, red bolero jacket",
     "tags": "aerith gainsborough, final fantasy vii",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 63,
@@ -690,7 +876,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "blonde hair, blue eyes",
     "outfit": "royal white and gold dress",
     "tags": "princess zelda, the legend of zelda",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 64,
@@ -701,7 +890,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "blonde twin tails, blue eyes",
     "outfit": "white and pink frilled dress",
     "tags": "lili rochefort, tekken",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 65,
@@ -712,7 +904,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "blonde hair, blue eyes",
     "outfit": "purple assassin suit",
     "tags": "nina williams, tekken",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 66,
@@ -723,7 +918,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "brown hair, brown eyes",
     "outfit": "pink and blue pilot suit",
     "tags": "d.va, overwatch, pilot suit",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 67,
@@ -734,7 +932,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "blonde hair, blue eyes",
     "outfit": "white and gold healer suit, mechanical wings",
     "tags": "mercy, overwatch",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 68,
@@ -745,7 +946,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "blue skin, red eyes, dark purple hair",
     "outfit": "purple bodysuit, sniper rifle",
     "tags": "widowmaker, overwatch",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 69,
@@ -756,7 +960,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long blue braids, blue eyes",
     "outfit": "punk outfit, arm guards",
     "tags": "jinx, arcane, blue braids",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 70,
@@ -767,7 +974,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "pink hair, blue eyes",
     "outfit": "red jacket, mechanical gauntlets",
     "tags": "vi, arcane, pink hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 71,
@@ -778,7 +988,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long dark hair, fox ears",
     "outfit": "red and white fantasy outfit, nine tails",
     "tags": "ahri, league of legends, fox ears",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 72,
@@ -789,7 +1002,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long dark hair, fox ears",
     "outfit": "modern pop star costume, nine tails",
     "tags": "kda ahri, league of legends",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 73,
@@ -800,7 +1016,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "platinum blonde braid, blue eyes",
     "outfit": "ice-blue sparkling gown, translucent cape",
     "tags": "elsa, frozen, blonde braid",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 74,
@@ -811,7 +1030,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "auburn hair, blue eyes",
     "outfit": "black bodice, blue skirt, magenta cape",
     "tags": "anna, frozen, auburn hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 75,
@@ -822,7 +1044,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "very long golden hair, green eyes",
     "outfit": "purple-pink corset dress",
     "tags": "rapunzel, tangled, long blonde hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 76,
@@ -833,7 +1058,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long black hair, brown eyes",
     "outfit": "blue and red hanfu-inspired outfit or armor",
     "tags": "mulan, disney, black hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 77,
@@ -844,7 +1072,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long black hair, brown eyes",
     "outfit": "turquoise two-piece royal outfit",
     "tags": "jasmine, aladdin, turquoise outfit",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 78,
@@ -855,7 +1086,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "brown hair, brown eyes",
     "outfit": "yellow ball gown",
     "tags": "belle, beauty and the beast, yellow dress",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 79,
@@ -866,7 +1100,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long red hair, blue eyes",
     "outfit": "purple seashell top, green mermaid tail",
     "tags": "ariel, the little mermaid, red hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 80,
@@ -877,7 +1114,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long wavy dark hair, brown eyes",
     "outfit": "red patterned crop top, cream skirt",
     "tags": "moana, disney, long dark hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 81,
@@ -888,7 +1128,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "dark hair, brown eyes",
     "outfit": "green lily-pad inspired gown",
     "tags": "tiana, princess and the frog",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 82,
@@ -899,7 +1142,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "curly red hair, blue eyes",
     "outfit": "dark teal medieval dress, bow and quiver",
     "tags": "merida, brave, curly red hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 83,
@@ -910,7 +1156,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "curly dark hair, green glasses",
     "outfit": "white embroidered blouse, colorful skirt",
     "tags": "mirabel madrigal, encanto, glasses",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 84,
@@ -921,7 +1170,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long black braids, dark eyes",
     "outfit": "black gothic dress, white collar",
     "tags": "wednesday addams, black braids",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 85,
@@ -932,7 +1184,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "short auburn bob, brown eyes",
     "outfit": "orange sweater, red skirt, glasses",
     "tags": "velma dinkley, scooby-doo, glasses",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 86,
@@ -943,7 +1198,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long orange hair, green eyes",
     "outfit": "purple dress, green scarf",
     "tags": "daphne blake, scooby-doo",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 87,
@@ -954,7 +1212,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long red hair, green eyes",
     "outfit": "black crop top, olive cargo pants",
     "tags": "kim possible, red hair, cargo pants",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 88,
@@ -965,7 +1226,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long black hair, green eyes",
     "outfit": "black and neon green bodysuit",
     "tags": "shego, kim possible, green outfit",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 89,
@@ -976,7 +1240,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "violet hair, violet eyes",
     "outfit": "purple hooded cloak",
     "tags": "raven, teen titans, purple cloak",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 90,
@@ -987,7 +1254,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long orange hair, green eyes",
     "outfit": "purple crop top and skirt",
     "tags": "starfire, teen titans, orange hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 91,
@@ -998,7 +1268,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "blonde pigtails, blue eyes",
     "outfit": "blue dress, black stripe",
     "tags": "bubbles, powerpuff girls",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 92,
@@ -1009,7 +1282,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "orange hair, pink eyes",
     "outfit": "pink dress, red bow",
     "tags": "blossom, powerpuff girls",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 93,
@@ -1020,7 +1296,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "black bob, green eyes",
     "outfit": "green dress, black stripe",
     "tags": "buttercup, powerpuff girls",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 94,
@@ -1031,7 +1310,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long red hair, green eyes",
     "outfit": "green spy catsuit",
     "tags": "sam, totally spies, red hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 95,
@@ -1042,7 +1324,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "blonde hair, blue eyes",
     "outfit": "red spy catsuit",
     "tags": "clover, totally spies",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 96,
@@ -1053,7 +1338,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "black hair, brown eyes",
     "outfit": "yellow spy catsuit",
     "tags": "alex, totally spies",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 97,
@@ -1064,7 +1352,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long black hair, grey skin",
     "outfit": "red boots, casual punk outfit, bass guitar",
     "tags": "marceline, adventure time",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 98,
@@ -1075,7 +1366,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long pink hair, blue eyes",
     "outfit": "pink dress, small crown",
     "tags": "princess bubblegum, adventure time",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 99,
@@ -1086,7 +1380,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "brown hair, brown eyes",
     "outfit": "colorful sweater, skirt",
     "tags": "mabel pines, gravity falls",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 100,
@@ -1097,7 +1394,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long auburn hair, green eyes",
     "outfit": "green plaid shirt, jeans, beanie",
     "tags": "wendy corduroy, gravity falls",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 101,
@@ -1108,7 +1408,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "short dark hair, brown eyes",
     "outfit": "purple hoodie, shorts",
     "tags": "luz noceda, the owl house",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 102,
@@ -1119,7 +1422,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "mint green hair, golden eyes",
     "outfit": "purple witch uniform",
     "tags": "amity blight, the owl house",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 103,
@@ -1130,7 +1436,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "long blonde hair, blue eyes",
     "outfit": "white and gold hero outfit",
     "tags": "adora, she-ra, blonde hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 104,
@@ -1141,7 +1450,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "red-brown hair, cat ears",
     "outfit": "red and black outfit",
     "tags": "catra, she-ra, cat ears",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 105,
@@ -1152,7 +1464,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "blue-black pigtails, blue eyes",
     "outfit": "red and black polka dot superhero suit",
     "tags": "marinette dupain-cheng, miraculous ladybug",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 106,
@@ -1163,7 +1478,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "white coat, purple mane, blue eyes",
     "outfit": "stylish purple fashion accessories",
     "tags": "rarity, my little pony",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 107,
@@ -1174,7 +1492,10 @@ window.INITIAL_CHARACTERS = [
     "appearance": "yellow coat, pink mane, teal eyes",
     "outfit": "pink butterfly accessories",
     "tags": "fluttershy, my little pony",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   },
   {
     "id": 108,
@@ -1185,6 +1506,9 @@ window.INITIAL_CHARACTERS = [
     "appearance": "pink hair, blue eyes",
     "outfit": "blue dress, colorful accessories",
     "tags": "poppy, trolls, pink hair",
-    "notes": ""
+    "notes": "",
+    "outfitCasual": "",
+    "outfitBattle": "",
+    "outfitFormal": ""
   }
 ];
